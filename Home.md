@@ -2,13 +2,10 @@ Welcome to the AL_SurveyPaper wiki!
 
 This repo consists of many easy to follow active learning examples in classical machine learning and deep learning frameworks.
 
-AL_Iris_SurveyPaper: This example is explained in the paper. This uses the iris dataset and using a simple active learner, one point is queried iteratively. The link: https://github.com/Eng-Alaa/AL_SurveyPaper/blob/main/AL_Iris_SurveyPaper.py  
-or https://github.com/Eng-Alaa/AL_SurveyPaper/blob/main/AL_IrisData_SurveyPaper.ipynb
+AL_Iris_SurveyPaper: This example is explained in the paper. This uses the iris dataset and using a simple active learner, one point is queried iteratively. **The link**: https://github.com/Eng-Alaa/AL_SurveyPaper/blob/main/AL_Iris_SurveyPaper.py  
+**or using jupyter notebook** https://github.com/Eng-Alaa/AL_SurveyPaper/blob/main/AL_IrisData_SurveyPaper.ipynb
 
-AL_IrisData_SurveyPaper: The same as AL_Iris_SurveyPaper, but using jupyter notebook to show the example in a step-by-step approach
-
-AL_NumericalExample: This example is also presented in the paper, here few data points are used to trace the steps of the code easily
-AL_NumericalExample (jupyter notebook of the AL_NumericalExample example)
+AL_NumericalExample: This example is also presented in the paper, here few data points are used to trace the steps of the code easily. The link: https://github.com/Eng-Alaa/AL_SurveyPaper/blob/main/AL_NumericalExample.py **or using jupyter notebook** https://github.com/Eng-Alaa/AL_SurveyPaper/blob/main/AL_NumericalExample.ipynb
 
 ALMultiLayerNN4: This example explains how AL works with multi layer NN. Here, we used pytorch and MNIST dataset. The AL can select new points randomly or using one of the                      sampling algorithms.
 
